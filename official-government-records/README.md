@@ -10,6 +10,9 @@ This directory is the focused collection index for official government documents
 4. [Email correspondence extraction](EMAIL-CORRESPONDENCE-EXTRACT.md) — initial selected LECC, NSW Health, NSW Ombudsman and other government correspondence.
 5. [Dropbox consolidation master index](https://www.dropbox.com/scl/fi/3r61fx8j1w55aqg2eicnv/Government-Records-Consolidation-Master-Index.paper?rlkey=6vzhnfcn192t3fikghwmgqfzs&dl=0) — prior Dropbox candidate register with 130 unreviewed file-path matches.
 
+6. [Full-text LECC and VDWC email extracts](LECC-VDWC-FULL-EMAIL-EXTRACTS.md) — selected full email text and message headers from LECC and Victorian Disability Worker Commission threads.
+7. [Full-text NSW Health, GIPA, Police and NCAT extracts](NSW-HEALTH-GIPA-POLICE-NCAT-EMAIL-EXTRACTS.md) — selected full email text and message headers from NSW Health, Ministry GIPA, NSW Police and NCAT threads.
+
 ## Existing source folders
 
 - [Dropbox import — official drive](../dropbox-import-2026-10-07/docs/official-drive/)
